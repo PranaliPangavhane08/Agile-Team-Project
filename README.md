@@ -10,9 +10,6 @@ to understand agile methodology and learn team collaboration using GitHub.
 1.Walekar Kaveri 
 2.Pangavhane Pranali
 3.Kolhe Vaishnavi
-4.Dube Pallavi
-5.Rupali Tilekar
-6.Shivani Pagare
 
 ## Project Domain
 Web Application

@@ -2,7 +2,7 @@
 Mini project for Agile practical
 
 ##Project Description
-this is a mini project devlopemed of the Agile Processes practical.
+this is a mini project developed of the Agile Processes practical.
 ## Project Objective
 to understand agile methodology and learn team collaboration using GitHub.
 
@@ -10,7 +10,8 @@ to understand agile methodology and learn team collaboration using GitHub.
 1.Walekar Kaveri 
 2.Pangavhane Pranali
 3.Kolhe Vaishnavi
-
+4.Dube Pallavi 
+5.Pagare Shivani
 ## Project Domain
 Web Application
 
@@ -19,3 +20,15 @@ Web Application
 -CSS
 -PHP
 -MYSQL
+## features 
+- user login
+- dashboard 
+- Data Management
+## Branching Strategy
+- main: Contains stable project code.
+- feature-login: Used for login feature development.
+- feature-dashboard: Used for dashboard development.
+- feature-api: Used for API development.
+## Project Status
+Initial project setup completed.
+4. Scroll down to the Commit changes section.
